@@ -5,7 +5,7 @@
 
 define('APP_NAME', 'AvalonBroker Signals');
 define('APP_VERSION', '1.0.0');
-define('APP_URL', 'http://trade.techinnovationbr.com.br'); // Altere para seu domínio
+define('APP_URL', 'http://localhost'); // Altere para seu domínio
 
 // Ambiente: 'development' ou 'production'
 define('APP_ENV', 'development');
@@ -17,9 +17,9 @@ define('APP_KEY', 'avalonbroker_secret_key_change_in_production_2024');
 // BANCO DE DADOS
 // ============================================================
 define('DB_HOST', 'localhost');
-define('DB_NAME', 'u591057133_trade');
-define('DB_USER', 'u591057133_trade');       // Altere para seu usuário MySQL
-define('DB_PASS', '?3A:3Ip^BN@u');           // Altere para sua senha MySQL
+define('DB_NAME', 'NOME_BANCO_AQUI');
+define('DB_USER', 'NOME_USER_AQUI');       // Altere para seu usuário MySQL
+define('DB_PASS', 'SENHA_AQUI');           // Altere para sua senha MySQL
 define('DB_CHARSET', 'utf8mb4');
 
 // ============================================================
